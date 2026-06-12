@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ProofsTable } from "@/components/proofs/ProofsTable";
 
 export const metadata: Metadata = {
-  title: "Proofs — Event Horizon",
+  title: "Proofs",
   description:
     "Live verification: the geodesic integrator behind the renderer is checked in your browser against analytic general relativity — photon sphere, shadow size, light deflection, ISCO, and Mercury's perihelion.",
 };

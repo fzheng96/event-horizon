@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { CSSProperties, ReactNode } from "react";
 
 export const metadata: Metadata = {
-  title: "About — Event Horizon",
+  title: "About",
   description:
     "What is physically exact and what is approximated in this black hole observatory: Schwarzschild geodesics, the thin-disk model, beaming, and the rendering shortcuts — with references.",
 };
